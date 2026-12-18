@@ -4,7 +4,7 @@ language: C++
 link: https://github.com/GanidhuAbey/Antuco
 ---
 
-A Vulkan-based C++ renderer. This project is 3D real-time renderer with a full PBR workflow:
+A Vulkan-based C++ renderer. This project is a real-time 3D renderer with a full PBR workflow, and loads scene files concurrently for 3× faster scene loading.
 
 Multi-PBR materials:
 

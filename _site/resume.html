@@ -42,35 +42,103 @@
     </div>
   </header>
   <body class="wrapper">
-    <h1 id="education">Education</h1>
+    <p>M.Sc. CS researcher in ML for sensing and simulation, with 2 years of industry C++/GPU experience. (<a href="/resume/Modern_Deedy-2.pdf">PDF version</a>)</p>
 
-<p>4th year student studying Computer Science at UBC (Expected Graduation Date: April 2026)</p>
+<h1 id="education">Education</h1>
 
-<p>GPA 4.0/4.33</p>
+<p><strong>M.Sc. Computer Science, University of British Columbia</strong> (Sept 2026 - April 2028)</p>
 
-<h1 id="work-experience">Work Experience</h1>
+<p><strong>B.Sc. Computer Science, University of British Columbia</strong> (Sept 2020 - April 2026)</p>
 
-<p><strong>Huawei Canada (September 2022 - 2024)</strong></p>
+<h1 id="experience">Experience</h1>
 
-<p>Worked on developing new techonlogy on top of open source game engine “O3DE” that was worked on in partnership with Amazon. My role involved developing a high-quality real-time hair rendering system that rivalled industry competitors (e.g. Unreal, EA, Unity, etc.). Some of my notable contributions are listed below:</p>
+<p><strong>UBC Sensorimotor Systems Lab, Researcher (Sept 2025 - Present)</strong></p>
 
 <ul>
   <li>
-    <p>Implemented new shadow mapping technique to resolve shadow resolution issues for hair shadows. Achieved a 16x visual improvement in terms of of shadow resolution while maintaining similar performance.</p>
+    <p>Worked on emg2face (arXiv 2026), a system predicting 3D facial expressions from 64-channel high-density surface EMG sensors, trained on data from 25 participants.</p>
   </li>
   <li>
-    <p>Re-hauled hair shadow system to account for semi-transparency of hair strands. New system improved the visual accuracy of hair shadows, eliminating 90% of visual error previously visible on curly hair assets.</p>
+    <p>Built the monocular 3D face-tracking pipeline for ground truth. Extracted 478 landmarks per frame (MediaPipe) from video and fit a parametric head model (GNM) to produce blendshape training targets.</p>
   </li>
   <li>
-    <p>Optimized shaders in the hair system. Reduced memory overhead by effectively re-using dynamic read-write memory when possible, removing dynamic branches, and optimized memory accesses. These optimizations contributed to a 20-30% performance improvement and reduced memory footprint by 50MB.</p>
+    <p>Built visualization and data-summary tools to evaluate the trained network that maps EMG to expression parameters.</p>
   </li>
   <li>
-    <p>Improved upon the TressFX simulation length constraint algorithm. New simulation maintained original hair volume 30% more effectively under extreme movement.</p>
+    <p>Developed an ML-based cloth simulation method that runs 40× faster than traditional FEM while preserving cloth motion behavior.</p>
   </li>
   <li>
-    <p>Worked on mobile development with advanced hair rendering. Optimized hair rendering system for mobile by moving to half-floats, reducing memory usage, and simplifying existing lighting algorithms. Achieved interactive frame rates while maintaining PC level quality.</p>
+    <p>Processed real-world cloth capture data for training: estimated physical parameters (system identification) and interpolated missing motion data.</p>
+  </li>
+  <li>
+    <p>Built and trained networks in PyTorch and Warp; replaced PyTorch operations with optimized CUDA kernels for 10× faster training and inference.</p>
   </li>
 </ul>
+
+<p><strong>Huawei Canada, Graphics Engineer (Sept 2022 - Sept 2024)</strong></p>
+
+<p>Worked on a high-quality real-time hair rendering and simulation system built on the open-source O3DE game engine.</p>
+
+<ul>
+  <li>
+    <p>Optimized hair shaders by reusing read-write memory, removing dynamic branches, and improving memory access, for a 20-30% speedup and 50MB smaller footprint.</p>
+  </li>
+  <li>
+    <p>Ported advanced hair rendering to mobile GPUs under tight memory and compute budgets (half-floats, simplified lighting), reaching interactive frame rates at PC-level quality.</p>
+  </li>
+  <li>
+    <p>Improved the length-constraint algorithm in TressFX’s hair physics simulation, preserving hair volume 30% better under extreme movement.</p>
+  </li>
+  <li>
+    <p>Redesigned hair shadow mapping: 16× higher shadow resolution with no performance loss, and modeled strand semi-transparency to remove 90% of the visual error on curly hair.</p>
+  </li>
+</ul>
+
+<h1 class="section-header">Publications</h1>
+
+<ul class="publication-list">
+
+  <li class="publication">
+    <div class="publication-title">
+      <a href="https://arxiv.org/abs/2610.09304" target="_blank">emg2face: Expressive Facial Animation with High-Density Surface EMG</a>
+    </div>
+    <div class="publication-authors"><strong>G. Abey</strong>, W. Greening, A. Kamboj, L. Helminger, A. Ghosh, K. Petranek, S. Orts Escolano, D. K. Pai</div>
+    <div class="publication-venue"><em>arXiv:2610.09304</em>, 2026</div>
+  </li>
+
+  <li class="publication">
+    <div class="publication-title">
+      <a href="https://arxiv.org/abs/2507.21288" target="_blank">SpringTime: Learning Simulatable Models of Cloth with Spatially-varying Constitutive Properties</a>
+    </div>
+    <div class="publication-authors">G. Chen, S. Suri, Y. Wu, Y. Cheng, <strong>G. Abeysirigoonawardena</strong>, E. Vouga, D. I. W. Levin, D. K. Pai</div>
+    <div class="publication-venue"><em>Graphics Interface (GI)</em>, 2026</div>
+  </li>
+
+</ul>
+
+<h1 id="projects">Projects</h1>
+
+<p><strong><a href="https://github.com/GanidhuAbey/Antuco">Antuco</a>, Vulkan-based C++ renderer</strong> (C++, Vulkan, GLSL)</p>
+
+<ul>
+  <li>Real-time 3D renderer with a full PBR workflow.</li>
+  <li>Loaded scene files concurrently using open-source libraries, making scene loading 3× faster.</li>
+</ul>
+
+<p><strong><a href="https://github.com/godotengine/godot">Godot Engine</a>, Contributor</strong> (C++, Vulkan, GLSL)</p>
+
+<ul>
+  <li>Identified and resolved several bugs in Godot’s Vulkan backend and submitted pull requests to fix them.</li>
+  <li>Contributed to the particle and depth-of-field systems with the engine’s core developers.</li>
+</ul>
+
+<h1 id="skills">Skills</h1>
+
+<p><strong>Languages:</strong> C++, C, Python, CUDA, Rust</p>
+
+<p><strong>ML, Data &amp; Tools:</strong> PyTorch, NVIDIA Warp, NumPy, MediaPipe, Linux, Git, CMake</p>
+
+<p><strong>Graphics:</strong> Vulkan, DX12, GLSL, HLSL, Unity, Godot</p>
 
   </body>
 </html>

@@ -1,0 +1,26 @@
+.publication-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.publication {
+  margin-bottom: 1.5em;
+  line-height: 1.6em;
+}
+
+.publication-title {
+  font-weight: bold;
+}
+
+.publication-title a {
+  color: inherit;
+}
+
+.publication-title a:hover {
+  color: #45a049;
+}
+
+.publication-authors,
+.publication-venue {
+  color: #555;
+}

@@ -44,10 +44,34 @@
   <body class="wrapper">
     <h1 id="about">About</h1>
 
-<p>Hi! I’m a computer science student currently in school, I’m particularly interested in computer graphics. I’m currently working on my own renderer and other small projects to improve my knowledge in the field (you can find my work on the Projects page!)</p>
+<p>Hi! I’m an M.Sc. Computer Science student at the University of British Columbia, doing research in the Sensorimotor Systems Lab. My work focuses on seeing how we can utilize modern sensing systems to create expressive simulation models: I’ve worked on predicting 3D facial expressions from high-density surface EMG (emg2face) and on learned cloth simulation that runs 40× faster than traditional FEM. My more recent work focuses on application of surface EMGs to hand movement.</p>
 
-<p>Outside of programming I love to spend time outdoors (snowboarding, mountain biking) and enjoy learning the guitar</p>
+<p>Before research, I spent two years as a Graphics Engineer at Huawei Canada building a real-time hair rendering and simulation system in C++ and GPU shaders. I’m still a graphics person at heart, and I keep working on my own Vulkan renderer and contributing to open-source engines like Godot.</p>
 
+<p>Outside of programming I love to spend time outdoors (snowboarding, mountain biking) and enjoy learning the guitar.</p>
+
+
+  <h1 class="section-header">Publications</h1>
+
+<ul class="publication-list">
+
+  <li class="publication">
+    <div class="publication-title">
+      <a href="https://arxiv.org/abs/2610.09304" target="_blank">emg2face: Expressive Facial Animation with High-Density Surface EMG</a>
+    </div>
+    <div class="publication-authors"><strong>G. Abey</strong>, W. Greening, A. Kamboj, L. Helminger, A. Ghosh, K. Petranek, S. Orts Escolano, D. K. Pai</div>
+    <div class="publication-venue"><em>arXiv:2610.09304</em>, 2026</div>
+  </li>
+
+  <li class="publication">
+    <div class="publication-title">
+      <a href="https://arxiv.org/abs/2507.21288" target="_blank">SpringTime: Learning Simulatable Models of Cloth with Spatially-varying Constitutive Properties</a>
+    </div>
+    <div class="publication-authors">G. Chen, S. Suri, Y. Wu, Y. Cheng, <strong>G. Abeysirigoonawardena</strong>, E. Vouga, D. I. W. Levin, D. K. Pai</div>
+    <div class="publication-venue"><em>Graphics Interface (GI)</em>, 2026</div>
+  </li>
+
+</ul>
 
 
   
@@ -55,8 +79,8 @@
 <h1 class="section-header">Projects</h1>
 
 
-  <h2><a href="https://github.com/GanidhuAbey/Antuco/tree/pbr" class="project-header">Antuco - C++</a></h2>
-  <p class="project-summary"><p>A Vulkan-based C++ renderer. This project is 3D real-time renderer with a full PBR workflow:</p>
+  <h2><a href="https://github.com/GanidhuAbey/Antuco" class="project-header">Antuco - C++</a></h2>
+  <p class="project-summary"><p>A Vulkan-based C++ renderer. This project is a real-time 3D renderer with a full PBR workflow, and loads scene files concurrently for 3× faster scene loading.</p>
 
 <p>Multi-PBR materials:</p>
 
@@ -77,6 +101,11 @@
 
   <h2><a href="https://github.com/GanidhuAbey/fluidsimulation" class="project-header">Fluid Simulation - Rust</a></h2>
   <p class="project-summary"><p>A 2D fluid simulation based on the paper “Stable Fluids” by Jos Stam.</p>
+</p>
+  
+
+  <h2><a href="https://github.com/godotengine/godot" class="project-header">Godot Engine (Contributor) - C++</a></h2>
+  <p class="project-summary"><p>Open-source contributions to the Godot game engine. I identified and fixed several bugs in Godot’s Vulkan rendering backend and worked with the engine’s core developers on the particle and depth-of-field systems.</p>
 </p>
   
 
